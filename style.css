@@ -1,5 +1,4 @@
 
-/* Google-style local font */
 @font-face {
     font-family: "Inter";
     src: url("./assets/fonts/inter/inter-variable.ttf")
@@ -7,8 +6,6 @@
     font-weight: 100 900;
     font-style: normal;
 }
-
-/* Reset */
 * {
     margin: 0;
     padding: 0;
@@ -32,8 +29,6 @@ body {
     color: var(--white);
     min-height: 100vh;
 }
-
-/* Navbar */
 
 .navbar {
     height: 72px;
@@ -88,15 +83,11 @@ body {
     outline-offset: 5px;
 }
 
-/* Main Layout */
-
 .main-container {
     min-height: calc(100vh - 144px);
     display: grid;
     grid-template-columns: 45% 55%;
 }
-
-/* Hero Section */
 
 .hero {
     display: flex;
@@ -123,8 +114,6 @@ body {
     line-height: 1.65;
     color: var(--light-blue);
 }
-
-/* Statistics Grid */
 
 .stats-grid {
     display: grid;
@@ -153,7 +142,6 @@ body {
     background-color: rgba(255, 255, 255, 0.06);
 }
 
-/* Top Part of Cards */
 
 .stat-top {
     display: flex;
@@ -173,8 +161,6 @@ body {
     letter-spacing: -1px;
 }
 
-/* Bottom Part of Cards */
-
 .stat-bottom h3 {
     font-size: 17px;
     font-weight: 500;
@@ -186,9 +172,6 @@ body {
     line-height: 1.5;
     color: var(--light-blue);
 }
-
-/* Footer */
-
 .footer {
     min-height: 72px;
     border-top: 1px solid var(--border);
@@ -199,8 +182,6 @@ body {
     font-size: 14px;
     font-weight: 500;
 }
-
-/* Menu Overlay */
 
 .overlay {
     position: fixed;
@@ -251,8 +232,6 @@ body {
     background: hsl(228, 99%, 58%);
     color: white;
 }
-
-/* Active Menu */
 
 body.menu-open .overlay {
     opacity: 1;
@@ -371,9 +350,6 @@ body.menu-open .menu-panel {
     }
 
 }
-
-/* Reduced motion */
-
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

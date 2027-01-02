@@ -38,15 +38,12 @@ menuBtn.addEventListener("click", () => {
     }
 });
 
-// Close when clicking outside
 overlay.addEventListener("click", closeMenu);
 
-// Close when clicking a menu link
 menuPanel.querySelectorAll("a").forEach(link => {
     link.addEventListener("click", closeMenu);
 });
 
-// Close using Escape key
 document.addEventListener("keydown", event => {
     if (event.key === "Escape" &&
         menuBtn.getAttribute("aria-expanded") === "true") {
